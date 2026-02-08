@@ -1,0 +1,6 @@
+
+{
+  "name": "Gemini Chat",
+  "description": "A high-performance AI chatbot powered by Google Gemini, featuring markdown support, real-time streaming, and a professional developer interface.",
+  "requestFramePermissions": []
+}
